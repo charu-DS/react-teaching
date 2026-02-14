@@ -1,0 +1,490 @@
+body{
+  background-image: url(".../Assets/rectangle.png");
+  width: 1440px;
+  height: 3955px;
+  margin: 0 0 0 0;
+}
+
+.sec1{
+  background-image: url("group-4.png");
+  width: 100%;
+  height: 1024px;
+  margin: 0 0 0 0;
+  float: left;
+}
+.sec1 nav{
+padding-top: 25px;
+overflow: hidden;
+padding-right: 4em;
+}
+img.Coding-X_Logo {
+width: 131px;
+height: 48px;
+margin: 0 675px 28px 50px;
+object-fit: contain;
+}
+nav a{
+display: block;
+color: #fff;
+text-decoration: none;
+padding: 14px 10px;
+float: right;
+}
+nav a:hover{
+text-decoration: underline white;
+}
+.phoneimg{
+  background-image: url("group-3.png");
+  width: 420px;
+height: 666px;
+margin: 28px 30px 2px 918px;
+object-fit: contain;
+}
+.Coding-X-A-New-Way {
+  width: 401px;
+  height: 25px;
+  margin: 2px 55px 26px 918px;
+  font-family: LacaText;
+  font-size: 20px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #fff;
+}
+.Rectangle {
+  width: 450px;
+  height: 100px;
+  margin: 26px 6px 0 888px;
+  border-radius: 100px;
+  background-color: transparent;
+  border: solid 2px #fff;
+  transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+.Rectangle:hover {
+    transform: scale(1.1);
+    
+}
+.Download-Now {
+  color: #fff;
+  font-family:LacaText;
+  font-size: 26px;
+  font-weight: bold;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: center;
+  color: #fff;
+}
+
+/* styles.css */
+.sec2 {
+background-image: url("group-16.png");
+width: 100%;
+height: 1224px;
+margin-top: 200px;
+float: left;
+}
+
+.container {
+display: flex;
+align-items: center;
+margin-top: 300px;
+}
+
+.phoneimg2 {
+width: 340px;
+height: 681px;
+object-fit: contain;
+ 
+}
+
+.left-text {
+display: flex;
+width: 570px;
+height: 681px;
+flex-direction: column;
+justify-content: flex-start;
+}
+
+.right-text {
+display: flex;
+width: 570px;
+height: 681px;
+flex-direction: column;
+justify-content: flex-start;
+}
+
+.img1{
+position: absolute;
+margin: 40px 20px 0 344px;
+}
+.ONE-STOP-SOLUTION-FO {
+  width: 300px;
+  height: 50px;
+  margin: 50px 40px 0 40px;
+  font-family: LacaText;
+  font-size: 20px;
+  font-weight: bold;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  justify-self: left;
+  opacity: 0.24;
+  color: #fff;
+}
+.left-text p:hover{
+color: rgb(0, 252, 34);
+}
+.right-text p:hover{
+color: rgb(0, 252, 34);
+}
+
+.img2{
+position: absolute;
+margin: 290px 20px 10px 344px;
+}
+.INTERACTIVE-CONTENT {
+width: 336px;
+height: 50px;
+margin: 220px 40px 10px 10px;
+opacity: 0.24;
+font-family: LacaText;
+font-size: 20px;
+font-weight: bold;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+text-align: center;
+justify-self: center;
+color: #fff;
+}
+.img3{
+position: absolute;
+margin: 550px 20px 10px 344px;
+}
+.BITE-SIZED-CONTENT {
+width: 314px;
+height: 25px;
+margin: 211px 22px 78px 30px;
+opacity: 0.24;
+font-family: LacaText;
+font-size: 20px;
+font-weight: bold;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+text-align: center;
+justify-self: center;
+color: #fff;
+}
+.img4{
+position: absolute;
+margin: 40px 390px 10px 10px;
+}
+.IN-DEPTH-TOPIC-COVER {
+width: 378px;
+height: 25px;
+margin: 60px 0 0 240px;
+opacity: 0.24;
+font-family: LacaText;
+font-size: 20px;
+font-weight: bold;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+color: #fff;
+}
+.img5{
+position: absolute;
+margin: 300px 20px 10px 10px;
+}
+.EXPERT-CURATED-COURS {
+width: 300px;
+height: 25px;
+margin: 240px 0 0 240px;
+opacity: 0.24;
+font-family: LacaText;
+font-size: 20px;
+font-weight: bold;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+color: #fff;
+}
+.img6{
+position: absolute;
+margin: 550px 20px 10px 10px;
+}
+.GET-CERTIFIED-BECO {
+width: 300px;
+height: 48px;
+margin: 220px 0 0 240px;
+opacity: 0.24;
+font-family: Montserrat;
+font-size: 20px;
+font-weight: bold;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+color: #fff;
+}
+.Oval {
+
+  width: 66px;
+  height: 66px;
+  opacity: 0.24;
+  margin-left: 50px; 
+border: solid 2px #fff;
+}
+
+.sec3 {
+background-image: url("horizontal.png");
+background-color: #23293d;
+width: 100%;
+
+padding-bottom: 50px;
+text-align: center;
+}
+
+
+.WHAT-USERS-SAY-ABOUT {
+font-size: 24px;
+font-weight: bold;
+color: #ffffff; 
+margin-bottom: 150px;
+}
+
+
+.flexbox {
+display: flex;
+justify-content: space-between; 
+gap: 40px;
+margin: 0 30px 30px 30px;
+}
+.flexitem {
+
+width: 30%; 
+height: 420px;
+background-color: rgba(27, 35, 59, 0);
+border-radius: 20px;
+text-align: center;
+color: #ffffff; 
+font-weight: bold;
+flex-grow: 1;
+border-style: solid;
+border-width: 1px;
+border-color: rgb(132, 0, 255); 
+transition: border-color 0.3s; 
+}
+.flexitem:hover {
+border-color: rgb(83, 39, 155); 
+}
+
+.sec3 .img-container{
+
+position: absolute;
+top: 2585px;
+margin-left: 150px;
+background-color: var(--dark);
+}
+.name{
+margin: 70px 0 10px 0; 
+font-size: 20px;
+}
+.Student{
+
+margin: 0 30px 0 30px;
+font-size: 16px;
+opacity: 0.42;
+font-weight: normal;
+font-stretch: normal;
+color: rgb(255, 255, 255);
+
+}
+.Path {
+position: absolute;
+margin: 0 -290px 0 -290px;
+
+opacity: 0.05;
+
+}
+.quote-icon {
+position: absolute;
+font-size: 100px;
+color: #fff; 
+
+}
+.description{
+margin: 25px 30px 0 30px;
+font-size: 16px;
+font-weight: normal;
+font-stretch: normal;
+font-style: italic;
+line-height: 2.06;
+}
+
+
+.EXPLORE-OUR-COURSES {
+font-size: 24px;
+font-weight: bold;
+color: #ffffff; 
+margin: 100px 0 150px 0;
+text-align: center;
+}
+.sec4{
+margin: 0 50px 0 50px;
+width:100%;
+}
+.image-slider {
+overflow: hidden;
+position: relative;
+ 
+margin: 0 auto; 
+}
+
+.image-wrapper {
+display: flex;
+  transition: transform 0.3s ease-in-out;
+  width: fit-content;
+  gap: 1em;
+}
+
+.image-wrapper img {
+width: 550px;
+height: auto;
+}
+
+.image-item {
+display: flex;
+position: relative;
+width: 300px;
+height: 400px;
+}
+.image-item img{
+width: 100%;
+height: 100%;
+}
+
+img {
+max-width: 100%;
+height: auto;
+}
+.Learn-Cybersecurity {
+width: 236px;
+height: 75px;
+margin: 18px 0 0;
+font-family: LacaText;
+font-size: 18px;
+font-weight: normal;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+text-align: center;
+color: #fff;
+}
+.HACKER-X {
+width: 100px;
+height: 25px;
+margin: 0 0 18px 0;
+font-family: LacaText;
+font-size: 20px;
+font-weight: 600;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+text-align: center;
+color: #a256f4;
+}
+.image-text {
+position: absolute;
+width: 90%;
+height: 94%;
+top: 50%;
+left: 50%;
+border-style: solid;
+border-width: 2px;
+border-color: rgb(132, 0, 255); 
+border-radius: 15px;
+transform: translate(-50%, -50%);
+opacity: 0;
+background-color: rgb(0, 0, 0);
+color: #fff;
+padding: 10px;
+text-align: center;
+justify-content: center;
+}
+.image-text:hover{
+opacity: 1;
+}
+
+.dots-container {
+text-align: center;
+margin-top: 10px;
+}
+
+.dot {
+display: inline-block;
+width: 10px;
+height: 10px;
+margin: 0 5px;
+background-color: #ccc;
+border-radius: 50%;
+cursor: pointer;
+}
+
+.active {
+background-color: rgb(115, 0, 255); /* Change the active dot color as needed */
+}
+footer{
+background-image: url("rectangle-copy-2.png");
+width: 1440px;
+height: 95px;
+margin: 71px 0 0;
+object-fit: contain;
+text-align: center;
+}
+
+.Privacy-Policy-Leg {
+width: 148px;
+height: 19px;
+margin: 0 17px 13px 16px;
+padding-top: 50px;
+font-family: LacaText;
+font-size: 16px;
+font-weight: normal;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+text-align: center;
+color: #fff;
+text-decoration: none;
+}
+.-Rightsol-Pvt-Ltd {
+width: 181px;
+height: 19px;
+margin: 13px 0 0;
+font-family: LacaText;
+font-size: 16px;
+font-weight: normal;
+font-stretch: normal;
+font-style: normal;
+line-height: normal;
+letter-spacing: normal;
+text-align: center;
+color: #fff;
+}
+
